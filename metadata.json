@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Gastos Inteligente",
+  "description": "Um aplicativo web para rastrear suas receitas e despesas com dicas financeiras personalizadas fornecidas pela IA.",
+  "requestFramePermissions": []
+}
